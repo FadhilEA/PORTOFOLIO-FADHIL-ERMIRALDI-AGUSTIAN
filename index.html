@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY_PORTFOLIO</title>
+    <link rel="stylesheet" href="css/tampilan.css">
+</head>
+
+<body>
+    <header>
+        <nav class="menu">
+            <ul>
+                <li><a href="#Home">HOME</a></li>
+                <li><a href="#Skills">SKILLS</a></li>
+                <li><a href="#Proyek">PROJECT</a></li>
+                <li><a href="#Certification">CERTIFICATION</a></li>
+                <li><a href="#Kontak">CONTACT</a></LI>
+                <li><a href="#Pesan">PESAN</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="Home" class="Home">
+        <img src="img/Cuplikan layar 2026-12-08 154748.png">
+
+        <section class="Home-teks">
+            <h1>Hi,it's <a>Fadhil</a></h1>
+            <a>
+                Nama saya Fadhil Ermiraldi Agustian. Saya murid SMK WIKRAMA BOGOR jurusan PPLG X-2, dan saya sedang
+                mempelajari mengenai bidang di jurusan saya. Saya tinggal di Kp.BangkongReang, Kec.Cicurug,
+                Kab.Sukabumi, Prov.Jawa Barat. Dan hobi saya adalah berolahraga dan bermain game
+            </a>
+        </section>
+    </section>
+    <section id="Skills" class="Container">
+        <h1>My Skills</h1>
+        <section class="skill-grid">
+            <section class="skill-item">
+                <img src="img/logo/HTML.png">
+                <h3>HTML</h3>
+                <a>Membangun kerangka tampilan sebuah web</a>
+            </section>
+            <section class="skill-item">
+                <img src="img/logo/CSS.png">
+                <h3>CSS</h3>
+                <a>Mendesain website/apk semakin berwarna dan bervariatif</a>
+            </section>
+            <section class="skill-item">
+                <img src="img/logo/JS.png">
+                <h3>JavaScript</h3>
+                <a>Membuat website semakin interaktif</a>
+            </section>
+        </section>
+    </section>
+    <section id="Proyek" class="Container">
+        <h1>Project</h1>
+        <section class="proyek-grid">
+            <section class="proyek-item">
+                <img src="img/proyek/UX HOMEPAGE APK DEKSTOP.png">
+                <section class="overlay">
+                    <h2>Login Page Apk Dekstop</h2>
+                    <p>Membuat login page apk/web</p>
+                    <a href="https://fadhilea.github.io/Tugas_pplg_FadhilErmiraldiAgustian/" target="_blank"
+                        rel="noopener noreferrer">Go to Link</a>
+                </section>
+            </section>
+
+            <section class="proyek-item">
+                <img src="img/proyek/Cuplikan layar 2026-12-17 054428.png">
+                <section class="overlay">
+                    <h2>To-do list dashboard</h2>
+                    <p>Membuat Web to-do list menggunakan AI</p>
+                    <a href="https://fadhilea.github.io/TO-DO-LIST-DASHBOARD/" target="_blank"
+                        rel="noopener noreferrer">Go
+                        to Link</a>
+                </section>
+            </section>
+        </section>
+    </section>
+    <section id="Certification" class="Container" class="">
+        <h1>Certification</h1>
+        <section class="cert-grid">
+            <section class="cert-item">
+                <img src="img/CERT/1.jpg">
+                <h3>Hour of Code</h3>
+            </section>
+            <section class="cert-item">
+                <img src="img/CERT/2.jpg">
+                <h3>Hour of Code</h3>
+            </section>
+            <section class="cert-item">
+                <img src="img/CERT/3.jpeg">
+                <h3>Hour of Code</h3>
+            </section>
+        </section>
+    </section>
+    <section id="Kontak" class="Container">
+        <h1>Kontak Sosmed</H1>
+        <h3>Click untuk masuk ke halaman web</h3>
+        <section class="Kontak-info">
+            <a href="https://wa.me/6281210255495" target="_blank" rel="noopener noreferrer" class="wa-btn">
+                <img src="img/logo/whatsapp.png">
+            </a>
+            <a href="https://instagram.com/emerallddd_8" target="_blank" rel="noopener noreferrer" class="ig-btn">
+                <img src="img/logo/instagram.png">
+            </a>
+            <a href="https://github.com/FadhilEA" target="_blank" rel="noopener noreferrer">
+                <img src="img/logo/github.png">
+            </a>
+        </section>
+    </section>
+    <section id="Pesan" class="Container">
+        <h1>Pesan untuk Saya</h1>
+        <section class="pesan-form">
+            <input type="text" placeholder="from" required>
+            <textarea rows="5" placeholder="Pesan yang ingin disampaikan..." required></textarea>
+            <button type="submit">Kirim Pesan</button>
+        </section>
+    </section>
+
+    <marquee>
+        <h1>THANKYOU FOR ATTENTION</h1>
+    </marquee>
+
+    <button id="backToTop" onclick="kembaliKeAtas()">
+        ↑
+    </button>
+
+
+    <script>
+        const tombol = document.getElementById("backToTop");
+
+        window.addEventListener("scroll", function () {
+            if (window.scrollY > 200) {
+                tombol.classList.add("show");
+            } else {
+                tombol.classList.remove("show");
+            }
+        });
+
+        function kembaliKeAtas() {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        }
+    </script>
+
+
+</body>
+
+</html>
